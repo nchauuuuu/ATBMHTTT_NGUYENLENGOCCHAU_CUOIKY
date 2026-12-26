@@ -1,0 +1,397 @@
+{
+ "tier": {
+  "Critical": 7518,
+  "Near miss": 1923,
+  "Undetermined": 545,
+  "Marginal": 61
+ },
+ "validity": {
+  "n": 237,
+  "tab": {
+   "false": {
+    "false": 18,
+    "true": 151
+   },
+   "true": {
+    "false": 10,
+    "true": 58
+   }
+  }
+ },
+ "coverage": {
+  "E_actor": 50.2,
+  "E_source": 54.8,
+  "E_event": 94.6,
+  "E_vuln_tech": 14.2,
+  "E_vuln_human": 26.7,
+  "E_predisp": 28.5,
+  "E_predisp_org": 0.7,
+  "E_impact": 53.3,
+  "E_impact_rated": 2.4
+ },
+ "channel_tier": {
+  "Critical": {
+   "Attacker disclosure": 1715,
+   "Employee report (ch.1)": 386,
+   "External researcher (ch.2/5)": 189,
+   "Higher-level notification (ch.6)": 268,
+   "Internal security function (ch.1)": 473,
+   "Other external party (ch.2)": 1402,
+   "Unknown": 3085
+  },
+  "Marginal": {
+   "Attacker disclosure": 23,
+   "Employee report (ch.1)": 5,
+   "External researcher (ch.2/5)": 0,
+   "Higher-level notification (ch.6)": 0,
+   "Internal security function (ch.1)": 8,
+   "Other external party (ch.2)": 10,
+   "Unknown": 15
+  },
+  "Near miss": {
+   "Attacker disclosure": 50,
+   "Employee report (ch.1)": 404,
+   "External researcher (ch.2/5)": 4,
+   "Higher-level notification (ch.6)": 38,
+   "Internal security function (ch.1)": 151,
+   "Other external party (ch.2)": 178,
+   "Unknown": 1098
+  },
+  "Undetermined": {
+   "Attacker disclosure": 141,
+   "Employee report (ch.1)": 30,
+   "External researcher (ch.2/5)": 0,
+   "Higher-level notification (ch.6)": 13,
+   "Internal security function (ch.1)": 40,
+   "Other external party (ch.2)": 47,
+   "Unknown": 274
+  }
+ },
+ "chan_chi2": {
+  "chi2": 1058.0826814502882,
+  "p": 1.5962246739868712e-226,
+  "dof": 5,
+  "cramersV": 0.4485899215708429,
+  "n": 5258
+ },
+ "chan_share": [
+  {
+   "channel": "Attacker disclosure",
+   "n": 1765,
+   "nm": 50,
+   "share": 0.028328611898016998,
+   "lo": 0.021553679734948608,
+   "hi": 0.037152236673142804
+  },
+  {
+   "channel": "Employee report (ch.1)",
+   "n": 790,
+   "nm": 404,
+   "share": 0.5113924050632911,
+   "lo": 0.4765645300359141,
+   "hi": 0.5461100226723056
+  },
+  {
+   "channel": "External researcher (ch.2/5)",
+   "n": 193,
+   "nm": 4,
+   "share": 0.02072538860103627,
+   "lo": 0.008088504310272446,
+   "hi": 0.052068836991900555
+  },
+  {
+   "channel": "Higher-level notification (ch.6)",
+   "n": 306,
+   "nm": 38,
+   "share": 0.12418300653594772,
+   "lo": 0.091826874296301,
+   "hi": 0.16585800468853024
+  },
+  {
+   "channel": "Internal security function (ch.1)",
+   "n": 624,
+   "nm": 151,
+   "share": 0.2419871794871795,
+   "lo": 0.21002767779963838,
+   "hi": 0.27710399298102556
+  },
+  {
+   "channel": "Other external party (ch.2)",
+   "n": 1580,
+   "nm": 178,
+   "share": 0.11265822784810127,
+   "lo": 0.09799827899644109,
+   "hi": 0.12919709893527875
+  }
+ ],
+ "logit": {
+  "Intercept": {
+   "OR": 6.5603,
+   "lo": 4.7196,
+   "hi": 9.1189,
+   "p": 0.0
+  },
+  "C(ind)[T.51]": {
+   "OR": 1.1399,
+   "lo": 0.7683,
+   "hi": 1.6912,
+   "p": 0.5153
+  },
+  "C(ind)[T.52]": {
+   "OR": 0.8024,
+   "lo": 0.5686,
+   "hi": 1.1325,
+   "p": 0.2105
+  },
+  "C(ind)[T.54]": {
+   "OR": 0.7628,
+   "lo": 0.5064,
+   "hi": 1.1489,
+   "p": 0.1951
+  },
+  "C(ind)[T.61]": {
+   "OR": 0.422,
+   "lo": 0.2913,
+   "hi": 0.6113,
+   "p": 0.0
+  },
+  "C(ind)[T.62]": {
+   "OR": 0.338,
+   "lo": 0.2508,
+   "hi": 0.4556,
+   "p": 0.0
+  },
+  "C(ind)[T.92]": {
+   "OR": 0.9839,
+   "lo": 0.706,
+   "hi": 1.3713,
+   "p": 0.9238
+  },
+  "C(ind)[T.other]": {
+   "OR": 0.8241,
+   "lo": 0.598,
+   "hi": 1.1357,
+   "p": 0.2372
+  },
+  "C(size)[T.SME]": {
+   "OR": 0.7208,
+   "lo": 0.6171,
+   "hi": 0.842,
+   "p": 0.0
+  },
+  "C(size)[T.unk]": {
+   "OR": 1.0049,
+   "lo": 0.8588,
+   "hi": 1.1759,
+   "p": 0.951
+  },
+  "C(era)[T.2016-19]": {
+   "OR": 1.6249,
+   "lo": 1.3732,
+   "hi": 1.9228,
+   "p": 0.0
+  },
+  "C(era)[T.2020+]": {
+   "OR": 12.197,
+   "lo": 6.3028,
+   "hi": 23.6033,
+   "p": 0.0
+  },
+  "C(era)[T.<=2010]": {
+   "OR": 0.5646,
+   "lo": 0.4667,
+   "hi": 0.683,
+   "p": 0.0
+  },
+  "phish_targeted": {
+   "OR": 1.0862,
+   "lo": 0.4122,
+   "hi": 2.8618,
+   "p": 0.8672
+  },
+  "phish_opport": {
+   "OR": 2.424,
+   "lo": 1.5182,
+   "hi": 3.8701,
+   "p": 0.0002
+  },
+  "ransom": {
+   "OR": 5.8501,
+   "lo": 2.9451,
+   "hi": 11.6203,
+   "p": 0.0
+  },
+  "exploit": {
+   "OR": 2.0098,
+   "lo": 1.2331,
+   "hi": 3.2756,
+   "p": 0.0051
+  },
+  "stolen_creds": {
+   "OR": 1.9981,
+   "lo": 1.2491,
+   "hi": 3.1961,
+   "p": 0.0039
+  },
+  "misconfig": {
+   "OR": 0.7197,
+   "lo": 0.5016,
+   "hi": 1.0327,
+   "p": 0.0742
+  },
+  "misdeliv": {
+   "OR": 3.5022,
+   "lo": 2.5496,
+   "hi": 4.8108,
+   "p": 0.0
+  },
+  "publish": {
+   "OR": 1.0791,
+   "lo": 0.7949,
+   "hi": 1.4649,
+   "p": 0.6254
+  },
+  "loss_theft": {
+   "OR": 0.1789,
+   "lo": 0.1546,
+   "hi": 0.2069,
+   "p": 0.0
+  },
+  "misuse": {
+   "OR": 4.1195,
+   "lo": 3.302,
+   "hi": 5.1395,
+   "p": 0.0
+  },
+  "unencrypted": {
+   "OR": 1.109,
+   "lo": 0.9629,
+   "hi": 1.2772,
+   "p": 0.1512
+  }
+ },
+ "logit_n": 9441,
+ "logit_pseudoR2": 0.2961614217714724,
+ "logit_auc": 0.8500466275634265,
+ "phish_test": "<Wald test (chi2): statistic=2.164704684435087, p-value=0.14121174926534347, df_denom=1>",
+ "patterns": [
+  {
+   "pattern": "phish_targeted",
+   "n": 37,
+   "crit": 32,
+   "p": 0.8648648648648649,
+   "lo": 0.7202258821599021,
+   "hi": 0.9408670557426799,
+   "nm_per_crit": 0.15625
+  },
+  {
+   "pattern": "phish_opport",
+   "n": 381,
+   "crit": 359,
+   "p": 0.9422572178477691,
+   "lo": 0.9141236460220254,
+   "hi": 0.9615616323591054,
+   "nm_per_crit": 0.06128133704735376
+  },
+  {
+   "pattern": "ransom",
+   "n": 1069,
+   "crit": 1059,
+   "p": 0.990645463049579,
+   "lo": 0.9828663192378854,
+   "hi": 0.9949109575212535,
+   "nm_per_crit": 0.009442870632672332
+  },
+  {
+   "pattern": "exploit",
+   "n": 1014,
+   "crit": 994,
+   "p": 0.980276134122288,
+   "lo": 0.969730950869359,
+   "hi": 0.9871960750041102,
+   "nm_per_crit": 0.02012072434607646
+  },
+  {
+   "pattern": "stolen_creds",
+   "n": 440,
+   "crit": 417,
+   "p": 0.9477272727272728,
+   "lo": 0.9227858877291758,
+   "hi": 0.964918476452744,
+   "nm_per_crit": 0.05515587529976019
+  },
+  {
+   "pattern": "misconfig",
+   "n": 331,
+   "crit": 285,
+   "p": 0.8610271903323263,
+   "lo": 0.8196033676401899,
+   "hi": 0.8941672653087702,
+   "nm_per_crit": 0.16140350877192983
+  },
+  {
+   "pattern": "misdeliv",
+   "n": 832,
+   "crit": 783,
+   "p": 0.9411057692307693,
+   "lo": 0.9229899201592134,
+   "hi": 0.9551670463971186,
+   "nm_per_crit": 0.06257982120051085
+  },
+  {
+   "pattern": "publish",
+   "n": 395,
+   "crit": 331,
+   "p": 0.8379746835443038,
+   "lo": 0.798411049656721,
+   "hi": 0.8710278817659883,
+   "nm_per_crit": 0.1933534743202417
+  },
+  {
+   "pattern": "loss_theft",
+   "n": 1961,
+   "crit": 806,
+   "p": 0.4110147883732789,
+   "lo": 0.38943275874146066,
+   "hi": 0.43294476773364166,
+   "nm_per_crit": 1.433002481389578
+  },
+  {
+   "pattern": "misuse",
+   "n": 1717,
+   "crit": 1591,
+   "p": 0.9266161910308678,
+   "lo": 0.9133066148728997,
+   "hi": 0.9380210844283339,
+   "nm_per_crit": 0.07919547454431175
+  }
+ ],
+ "panel": {
+  "n": 323,
+  "industries": 19,
+  "beta_nm": 0.048323805840688766,
+  "ci": [
+   -0.06821338456966569,
+   0.16486099625104322
+  ],
+  "p": 0.4163746078047411,
+  "beta_cr": 0.20674739865957256,
+  "p_cr": 0.0883621122900795,
+  "LR": 0.5221093098705296,
+  "LR_p": 0.469943294802572
+ },
+ "era": {
+  "Critical": {
+   "2011-15": 0.7607,
+   "2016-19": 0.832,
+   "2020+": 0.9916,
+   "<=2010": 0.6156
+  },
+  "Near miss": {
+   "2011-15": 0.2393,
+   "2016-19": 0.168,
+   "2020+": 0.0084,
+   "<=2010": 0.3844
+  }
+ }
+}

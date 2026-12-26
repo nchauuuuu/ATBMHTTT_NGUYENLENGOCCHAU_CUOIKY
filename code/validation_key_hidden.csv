@@ -1,0 +1,371 @@
+id,crosswalk_tier_D1,crosswalk_tier_D2,channel,era,stratum
+f745b6e0-055d-11ea-889a-bd9e961d3ab1,Critical,Critical,Employee report (ch.1),2016-19,Critical|Employee report|2016-19
+8f9e5e50-e935-11e9-b01d-8d8474fb7a4b,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+568a66d0-1d42-11eb-866e-51f25f42af12,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+BB092B9F-CB42-4970-8EE0-EAC1F39736EE,Marginal,Marginal,Unknown,2016-19,Marginal|Unknown|2016-19
+512dda70-d57c-11e7-af4f-6b5d4514198e,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+3CE146C3-4D5A-4B43-AE3F-8A0E89AD9CD7,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+1D7360C4-1BF4-4C40-BAB5-E5CA6F605EF6,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+1F50FD2B-D38D-4921-91B5-97B6C56DF5DE,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+f7853b60-146f-11e9-9b0e-db2459a65ffe,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+A62898A7-8145-44CD-A655-662C8FFE23F5,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+2B6CD665-2937-4729-AAD6-2B7E211A6D81,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+5080b2a0-bda3-11e7-822d-6d41de439a88,Critical,Critical,Attacker disclosure,2016-19,Critical|Attacker disclosure|2016-19
+EE0E8BA2-7D15-4C62-AC49-6405DA49EA81,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+7d57da50-eeaa-11e7-b683-c1703914e4a4,Critical,Critical,Other external party (ch.2),<=2010,Critical|Other external party|<=2010
+1679091C-5A88-0FAF-6FB5-E6087EB1B2DC,Near miss,Near miss,Attacker disclosure,2020+,Near miss|Attacker disclosure|2020+
+F59CBE0A-1EEB-4FA9-85EC-EFD55EF0CF9D,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+22BB329D-3A38-4E51-8829-B811F111E91C,Marginal,Marginal,Employee report (ch.1),2011-15,Marginal|Employee report|2011-15
+A1901EC7-4F4A-4770-B0DD-FBC0613E4BB2,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+41515784-6985-4F96-951A-89FFF232E225,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+085A4B6B-8143-43F9-A0F7-5A899BA5624B,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+56484370-2893-47C8-ADF8-33215200E70E,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+4461B95F-B854-4F35-9CC5-E6A7883825ED,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+C2F7D1F5-4B59-4B69-9126-3E5E7C501DC2,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+55051A8F-4AD4-4587-AE19-278B5E531763,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+4B5F2840-5DEB-4E35-A6F8-5DABD9720D15,Near miss,Near miss,Attacker disclosure,2016-19,Near miss|Attacker disclosure|2016-19
+1575B00F-7E62-4DD3-A667-2BD1DB2A4978,Critical,Critical,Higher-level notification (ch.6),<=2010,Critical|Higher-level notification|<=2010
+43DE11F0-D9BB-4A4B-9C4D-E5E07E000EA2,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+B0B6CA56-1A03-4314-87A8-28B1B539995C,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+EF3A08C8-7F67-4914-987E-E5BEB28ABB28,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+2EA6047E-EAD1-4B07-9833-537415BF0E54,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+7faf95d0-8687-11e7-8e76-6d3ed9e599f7,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+38E823FC-BE0A-4A80-9542-F0899C4EE613,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+34E718E1-0013-483C-B2B7-EFA3CF27AF70,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+EA5A4AE5-6C53-4369-84C0-70DF716C004C,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+6724D529-2870-4505-9633-670A4822E24C,Marginal,Marginal,Internal security function (ch.1),2016-19,Marginal|Internal security function|2016-19
+3E281C3C-5B6B-4AB5-ACE6-D8B5D87E70AC,Critical,Near miss,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+63DF75F3-C4A4-494A-A65B-29BA8ED136D0,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+52A96C8F-6A43-40EA-BC3B-2E736A3B541A,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+E20F9CCA-8E45-43AA-AD4A-31213CB7D424,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+79844EEF-F7FD-4CB6-AF9E-F75BC944AE07,Near miss,Near miss,Unknown,<=2010,Near miss|Unknown|<=2010
+1CB94F53-5A24-4263-967C-3FD08BDFCDB2,Near miss,Near miss,Other external party (ch.2),<=2010,Near miss|Other external party|<=2010
+16775FDB-1A7B-455E-9293-8B57B53B5927,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+81DBFFE2-4AA9-4AE1-81A8-BA279B37213D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+9DF97E30-EDE9-4206-A421-C9464E44C74E,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+C5085366-AC6A-4F1A-95F8-48A151895D45,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+EA4395B6-2B18-4BC3-8D2B-C8DF908E2C23,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+7DCA0B0F-CF1F-4DA3-B233-F0C188A098A0,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+6cc85c30-1217-11eb-a3ae-53136ea5d4e6,Critical,Near miss,External researcher (ch.2/5),2020+,Critical|External researcher|2020+
+811E782A-64C2-4295-A79D-1D0091356B17,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+4d62af30-0259-11eb-8781-bfb630cdf748,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+B69EE252-E06A-4776-8B3F-22E3BA3B9736,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+B93F7BFF-4E44-4E92-B769-CA3FB34894F1,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+4CF529BF-B044-490C-8280-074A03780222,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+874c0d30-8e7b-11e8-8003-e3ff5269fee2,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+284A0C4E-5696-4CEF-84FB-1D7FB4040650,Marginal,Marginal,Other external party (ch.2),2011-15,Marginal|Other external party|2011-15
+54119DE6-083F-442E-8BD2-BE6A9435E8AA,Critical,Critical,Internal security function (ch.1),2011-15,Critical|Internal security function|2011-15
+D33E9C57-8EBB-461F-9C73-4F91196BF9F7,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+8B1E841C-E304-426D-A3D8-AA8CB01C4E37,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+D6F921C8-9A6A-424A-841F-F1BCD0CCE5DF,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+E7EF051F-4F7A-444A-A595-0899B4B0B550,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+939A51CF-A852-4C18-B624-A96BCFA926EC,Marginal,Marginal,Other external party (ch.2),2011-15,Marginal|Other external party|2011-15
+22361A4F-5AB7-4C92-A0AC-FB740515A416,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+371E7E46-A9D9-4447-8153-BC26FCA4CDA6,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+467D0890-00C9-4FC4-8E37-CA4989FC4C7F,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+523a96f0-8695-11e7-8e76-6d3ed9e599f7,Critical,Critical,Attacker disclosure,2016-19,Critical|Attacker disclosure|2016-19
+51B0603E-FE1A-4581-BAA6-6FAF5A496C64,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+9D94C7D1-D0F2-493B-BB3F-314043B33D14,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+EA1C06DA-4775-4672-8376-73AED1F536C0,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+A41A67E4-351E-4F33-9789-B516051C84BF,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+3798D0C8-0E8D-4A81-BECC-14580856C6D9,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+6E2065F8-0D5A-4B07-859E-45A9C98EFC2D,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+6BA8500B-E6B3-48A0-88EC-8F3061ACFBC2,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+8297F79E-EDB7-4420-9A58-7F8B19136C75,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+BDED8721-3BA2-42A5-94AD-64101F797F6C,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+EDA98B08-12A7-448D-A04A-A88D285D2FD8,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+FB86C6B8-5220-4E28-A4D3-D5407F36AA97,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+0dd51e00-c965-11e7-93c5-ff5db9c7b572,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+B1B8E5FA-FADA-414F-9559-39988B2CBBE8,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+28e1ad70-ee38-11eb-a0c0-efc7cda0e23f,Critical,Critical,Higher-level notification (ch.6),2016-19,Critical|Higher-level notification|2016-19
+5AEAF0CE-7E92-4019-B7EF-AE1FB97B0028,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+DBEBEFE2-869F-4535-BE91-EA17614F8C71,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+29AEA135-067D-428F-8D15-4AE0F6A14BA1,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+8A48011D-0892-43F1-A321-8BC8B5C8B90D,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+26f37b00-c561-11e7-9e23-d39fd27e665b,Critical,Critical,Internal security function (ch.1),2016-19,Critical|Internal security function|2016-19
+A3E5917D-8912-4005-9D39-F2D975F6F316,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+2D8DA244-64F9-4B6F-B7A5-7A5DB77656DB,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+26471DFE-E2C7-4319-9808-D27490CE8F87,Critical,Critical,Internal security function (ch.1),2011-15,Critical|Internal security function|2011-15
+0A9B0D29-6655-4DBD-A2DB-B0DF577F382D,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+e1cf1da0-9d6e-11e7-af90-45f1ceac3d54,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+71947130-cf39-11e9-89a9-015b821d7cea,Critical,Critical,Attacker disclosure,2016-19,Critical|Attacker disclosure|2016-19
+349c1500-38d0-11ec-b42b-a7ad11fc87ee,Critical,Critical,Internal security function (ch.1),2020+,Critical|Internal security function|2020+
+F1918CB2-0855-48EF-AB60-DDBBD35038C9,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+0A24DA94-8FCF-41A0-9775-1677854CA413,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+4CBAF006-47BE-4F37-B14A-3D7B1642A7EA,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+480FB8D3-4BBA-43BB-85CA-11C2C93A7CC9,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+C6C30497-82CE-4136-88BA-9050FB0CCA6F,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+E9D0E060-89A3-4F69-B264-C9AF8D24EFC8,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+6FA25B24-A227-45A0-9664-BA4601C64829,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+d22736f0-c31e-11e7-8b51-4ba52e63b6cc,Marginal,Marginal,Unknown,2016-19,Marginal|Unknown|2016-19
+9E74E102-9743-4208-A9ED-B2E829F76E84,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+5783DFB0-AF62-4A98-8AB8-B420C4730A2F,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+5fdfe420-b419-11e7-9de8-4bde146bf807,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+9E65802C-5C49-4AA2-B423-85D3069CD5FD,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+61DF7FB8-E1E6-4566-9BD1-DF615CE8CCC1,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+42251066-B7A2-40E1-BD57-2A64F3507C1F,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+dcbd5640-945f-11e8-8a69-45d02d35861b,Critical,Critical,Internal security function (ch.1),2016-19,Critical|Internal security function|2016-19
+41E33387-D782-4AC9-99D3-366CD0C8B100,Near miss,Near miss,Unknown,<=2010,Near miss|Unknown|<=2010
+38c01350-72f7-11e7-a859-bd14321ac1c3,Critical,Critical,Employee report (ch.1),2016-19,Critical|Employee report|2016-19
+6CD44468-F59D-4F7A-9D88-C9DCEA743969,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+96940160-fb23-11e9-ac31-5797fdf8a397,Marginal,Marginal,Other external party (ch.2),2011-15,Marginal|Other external party|2011-15
+D8214EC3-F7D7-45AB-9659-934E90EABD15,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+7dec58b0-80fa-11e7-8520-b5d4bef506ca,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+267E26E0-55BF-4174-8183-2033E271BA26,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+1A17F6C1-5EDD-4358-B7D0-63A794C899EA,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+5b7713a0-073e-11ec-863c-8359987c65e0,Near miss,Near miss,Other external party (ch.2),2020+,Near miss|Other external party|2020+
+BAA7B824-DE1B-4407-9ECE-896C575B4D14,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+58EBCAF2-6BA7-4883-88E0-E45702110B85,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+0AD0D199-B76A-4D25-9A84-A8D0DE58F47A,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+a2b41b90-25df-11ec-8021-93be7268887c,Critical,Critical,Employee report (ch.1),2020+,Critical|Employee report|2020+
+ca333a70-1720-11ec-8047-3b8ad7d3e0d0,Critical,Near miss,External researcher (ch.2/5),2020+,Critical|External researcher|2020+
+089D303D-E0F2-4429-9A8F-5240A5BA429E,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+E61F8238-85E2-4B67-9B5C-AF51A0367DB1,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+5ae39280-1d0f-11ea-93dd-ad92e007263c,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+EB7B85A4-CA81-4C83-8B1E-2F7319E0BCC4,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+545A1F0C-A09C-40C5-A758-E6F4D853B6CC,Critical,Near miss,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+7C527430-39D2-4E60-A5DA-176C28205623,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+2463672C-E0D9-4F6D-B9EA-6A2D36CC1F37,Near miss,Near miss,Higher-level notification (ch.6),2011-15,Near miss|Higher-level notification|2011-15
+1FF73909-38CE-4EB1-8E7E-0718ADFE7536,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+8DCFB885-48A9-4882-8577-7FD4C9C2AFD8,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+BF11CCEE-0AE0-4FCD-84A2-E28CEAEDD05A,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+43212eb0-04b2-11eb-8c43-8ded27596b66,Near miss,Near miss,Unknown,2020+,Near miss|Unknown|2020+
+6F45152E-A12F-42C2-82D1-290AE906895F,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+FA6472D2-5D9B-4D55-9442-2FD984F0B3F8,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+71F02F6A-59F7-4BC5-B8DD-4D2B7C6D83D0,Near miss,Near miss,Attacker disclosure,2011-15,Near miss|Attacker disclosure|2011-15
+9DDFC40C-5612-4160-B4E5-5DCEA02AEED2,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+011B835F-8DC0-4EAC-BA14-52156C75A1F4,Near miss,Near miss,Unknown,<=2010,Near miss|Unknown|<=2010
+3B96FB77-498B-4ED1-BDD2-BF05E3923A8E,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+66bc8120-e378-11e7-bf7a-0771e1cc9602,Near miss,Near miss,Internal security function (ch.1),<=2010,Near miss|Internal security function|<=2010
+A6C44A9A-8E9A-4BFE-A2B6-1005FDF8F5A0,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+927A02AA-0F6F-4CC9-8DAF-D38D2414A104,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+1511a700-22dc-11eb-b221-a300329fb9cf,Marginal,Marginal,Internal security function (ch.1),2020+,Marginal|Internal security function|2020+
+216a8c80-9d68-11e7-af90-45f1ceac3d54,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+46F0E733-3167-421E-953C-D18EA1BC22CB,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+6DCD8270-C3F4-485B-B542-C6DC8C413BF1,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+FCA43278-6D87-4ABF-A918-3FA416F7551C,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+37D97D72-87C6-47CD-B697-CA051E00022B,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+7032A74E-FF49-491E-95D4-1EF6B3CC7406,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+93222308-4EAA-4FEA-96BE-6F7064FB0952,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+8BA32FFC-6ABF-4AD8-8900-3E69A98F838F,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+3CE070BF-EA18-43C5-8F91-8D1CC76D8323,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+013d6d40-fbeb-11e9-8c71-6b6c5a5368d9,Critical,Critical,Attacker disclosure,2016-19,Critical|Attacker disclosure|2016-19
+99C82927-59CC-49C5-B561-212590EDF30D,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+61C210BD-511F-42FA-8429-2FD78BB5A83F,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+2532904F-F4E0-47C7-BF92-3253CE310573,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+FFAA881C-1365-4E73-94F2-EEDF88378AAF,Critical,Critical,Internal security function (ch.1),2011-15,Critical|Internal security function|2011-15
+98E13D45-AEED-4AAA-A58E-8DEE83093970,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+5dd1c870-b47a-11e9-b6ed-d1eb4820968c,Marginal,Marginal,Employee report (ch.1),<=2010,Marginal|Employee report|<=2010
+E8D51AC0-053B-4978-9B4B-37B09DAA88EE,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+10D8A632-1904-4020-BB83-AF9B25B3B500,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+974BE8BF-2884-4426-A448-E35DB1390D46,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+01751630-b347-11e7-9de8-4bde146bf807,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+AC9B9258-083E-4372-B6AC-274B40DD7AF3,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+37A6B76C-CFE3-4FBF-B109-C627508EB364,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+DB3095ED-717B-4068-ACDC-C70B85B835CB,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+42EC4C3F-89FD-400A-B9DF-F24F6A5DAC7E,Critical,Critical,Employee report (ch.1),2011-15,Critical|Employee report|2011-15
+35F0979F-4678-4AA2-BD49-B931E4D1BE6D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+25461118-6CFD-4125-96F0-32BB6AED68DC,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+D3D94468-02A4-4259-755D-38E6D163E820,Critical,Critical,Unknown,2020+,Critical|Unknown|2020+
+EAF2C87A-5530-43C0-8C7F-C48C240AB00D,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+4ca17160-10b0-11ec-ac2c-abfc822846a5,Marginal,Marginal,Internal security function (ch.1),2020+,Marginal|Internal security function|2020+
+b9a65ae0-ce55-11e9-a07e-2170fe2d70c6,Marginal,Marginal,Other external party (ch.2),2016-19,Marginal|Other external party|2016-19
+CB4BC4A0-5D89-455E-807B-DCB31712408C,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+94daf8d0-2903-11e9-adf7-352895b3dcd2,Critical,Critical,Higher-level notification (ch.6),2016-19,Critical|Higher-level notification|2016-19
+180A2319-FAF4-4AA6-B1F3-AECDB4BBEC3B,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+04F872FE-BAB1-4D31-84DA-BBCCA50FFF78,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+229d4a70-027a-11e9-aee0-f7420d4f3238,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+66670517-B391-4CF9-B929-3CB6206BAFFF,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+80629175-98C7-40E5-8A83-A89A5A9376A0,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+B8804EE9-CAA8-4649-A85D-99038027E857,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+BECCF0ED-81B2-43B6-BA05-C32FCA9347D4,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+c241a930-d581-11e7-af4f-6b5d4514198e,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+02FE93E3-CB57-4C96-90DA-C17D22C6A12F,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+5061fbd0-eaad-11e7-92b6-dfe49f9d7042,Critical,Near miss,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+17f8b720-1c3d-11ea-a0aa-479da677bbbc,Near miss,Near miss,External researcher (ch.2/5),2016-19,Near miss|External researcher|2016-19
+FC77F4B5-2265-4C86-B628-5CB00975B790,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+b8918980-d42b-11eb-a192-c5509024cd4a,Critical,Critical,Other external party (ch.2),2020+,Critical|Other external party|2020+
+99840D17-37D0-4089-886F-91B69BFE8163,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+4914079A-787A-4A95-852B-15B79E1FD960,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+A709F818-004D-4388-BF34-5939CDDB32BE,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+9C74500E-D2BB-46D7-A3FD-B17E0E496DDA,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+498b98a0-a085-11e8-899a-23ad2f84ca7d,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+bfd78b10-034d-11e9-aee0-f7420d4f3238,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+46AC09CF-01A2-43AE-9AFC-F6BB0FA20D3A,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+48604AC1-A511-45DB-AF7E-243CD25E8BE2,Near miss,Near miss,Employee report (ch.1),<=2010,Near miss|Employee report|<=2010
+cc7a6720-eeb3-11e7-b683-c1703914e4a4,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+D58A7DFF-EFAB-47ED-8D93-5A4A4E323AE6,Critical,Critical,Internal security function (ch.1),2011-15,Critical|Internal security function|2011-15
+5de73950-b69f-11e8-b56a-011002460f8b,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+A83A9CFC-424E-464A-807B-ADBD009B1E68,Critical,Critical,Employee report (ch.1),2011-15,Critical|Employee report|2011-15
+7BF6DB70-BC1A-4B46-95C9-867728CAD858,Marginal,Marginal,Other external party (ch.2),2011-15,Marginal|Other external party|2011-15
+CC4CC0AF-19AC-4852-9553-C6A0F12E66F8,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+225076E4-22B3-4587-AFA6-F5AAB526BB23,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+9525f0f0-1c29-11ea-a0aa-479da677bbbc,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+E269CD10-324E-4B1F-ACA2-5C251804D123,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+667542B0-F06D-40F8-BCB1-E0C5FE80A400,Near miss,Near miss,Employee report (ch.1),<=2010,Near miss|Employee report|<=2010
+30A3B892-01E7-480E-ABA5-3DCA29D89D7F,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+FE056EBB-F0BE-49D2-AED4-0DB3756D566D,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+8D975F56-EFE9-4BBD-A2D5-E66A87992A87,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+D40C05F9-AD42-43AD-AFE3-9FCAEBD9AA7F,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+4306365C-950B-4234-B8F6-4D9B97FEBF6D,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+55BF5F01-BA11-411E-BAA6-465E5FDEA0A4,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+DD2E42E4-CF30-4212-AC7A-4B989454B7F2,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+a194a770-de86-11eb-92f2-17e9027f1a94,Near miss,Near miss,Internal security function (ch.1),2020+,Near miss|Internal security function|2020+
+DA569083-AA61-4143-A6F0-1F4291AA1B04,Near miss,Near miss,Higher-level notification (ch.6),<=2010,Near miss|Higher-level notification|<=2010
+8DE4DE0A-DE31-48B6-B580-318A82EFC462,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+21A91BBA-E8F4-4EB1-93E1-463B1D68403D,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+D2761208-761A-40D6-BA90-EB0607919BB3,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+5DB32A25-E8DE-4DE3-8307-46B0E2FCDAAB,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+0DEFAE56-694B-472F-96F5-A04488B76453,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+A66038DE-39C0-4F07-97F8-4F948CA7B6E7,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+41C14EA1-73CE-4F01-9306-67FEFE413BEE,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+9E7535DC-22D9-405A-98C3-5FB14A9F6157,Critical,Critical,Employee report (ch.1),2016-19,Critical|Employee report|2016-19
+D8251F40-CBDF-45A0-8A88-DDE184638972,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+41C9EE0D-6D72-44A2-A222-7A4170C5571B,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+61087A58-5CB0-40E7-A89A-86F95350A651,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+239dbd50-33b8-11e9-98e0-dd5a6fccbee9,Critical,Near miss,External researcher (ch.2/5),2016-19,Critical|External researcher|2016-19
+6752d5e0-9cd1-11e8-875e-27a7b7789f98,Marginal,Marginal,Internal security function (ch.1),2016-19,Marginal|Internal security function|2016-19
+67ADA44C-5C15-4447-8991-63C34E2980F8,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+0FAB5DC0-7986-4352-B34C-9432EE2B3654,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+b7413570-ee3a-11eb-a0c0-efc7cda0e23f,Critical,Critical,External researcher (ch.2/5),2016-19,Critical|External researcher|2016-19
+36ad4af0-8766-11e7-944f-971cfc93387d,Marginal,Marginal,Unknown,2016-19,Marginal|Unknown|2016-19
+8E1D555C-59A5-4E93-A726-0721A4995F1F,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+248BE843-1169-402F-9C32-698BFAB6CACD,Critical,Critical,Higher-level notification (ch.6),2011-15,Critical|Higher-level notification|2011-15
+90FAA09A-AB57-4ED0-98AB-1CF135933175,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+623304C8-ABE7-4289-BCA9-B7C03796F90A,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+93CF18ED-B5A5-481F-A940-F6C3E81399FF,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+6A703FC6-972F-475F-857C-4CB39A808032,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+D4B1096B-5360-4FC7-AD18-2DDF727BB212,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+6585f8e0-9430-11e8-917e-2d57f68ecfdb,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+5cfa3090-8dda-11ec-bb25-234a6ad089e5,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+F7DD1782-0AD1-455C-A315-3B325263DD3F,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+0F2A8478-9005-4E43-B1A2-5A06EE510169,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+75C1D47E-20B5-4D2B-81E1-A3037608F23C,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+ba03c890-ca3f-11e7-8487-35d59b80f11b,Critical,Critical,Internal security function (ch.1),2016-19,Critical|Internal security function|2016-19
+AB2D8E43-7A5E-490D-AA59-3EF0A87596DD,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+7cfa2db0-7c5e-11e7-8ec0-e369e9638092,Marginal,Marginal,Other external party (ch.2),2011-15,Marginal|Other external party|2011-15
+A09A513E-6B31-4F7D-B96F-D64C032AE7DD,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+E041C396-D7BE-48B6-BF6F-942A68141E31,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+909CD2CC-A501-4C30-901D-3D56DA0ABE54,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+7981A7DC-6186-4DD1-9769-F2C408E5D96F,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+524BA61A-5C62-4E1E-AD00-4CB5749A837F,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+EFB41516-1BC9-4AF6-9742-58CF4AA3177E,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+A6CC356A-CB4F-4F98-B641-37CBA5934BBF,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+cb7b9190-35d5-11e9-873a-cf0b385b0ca1,Critical,Critical,Attacker disclosure,2016-19,Critical|Attacker disclosure|2016-19
+FA728AFB-D923-48F6-B910-331BDF9B1CEB,Critical,Critical,Internal security function (ch.1),<=2010,Critical|Internal security function|<=2010
+EA257B0A-20F8-4F5E-8398-923D1082AF87,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+A87FF679-A2F3-E71D-9181-A67B7542122C,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+CB673F21-DA17-4210-8397-357F71F58197,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+b95f16d0-07d4-11eb-9be5-67f56bbd8cb4,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+91E6A812-746C-4BCA-B4C0-F8588A2B0928,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+D6994E65-5EB6-449B-BEAC-6EB48A1BB4EF,Critical,Critical,Higher-level notification (ch.6),2020+,Critical|Higher-level notification|2020+
+504273CF-C450-4673-AD26-702CFD78EB14,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+9BF059D0-ED8F-467E-8918-2CD5B8114B6A,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+ad2653d0-d3bd-11e8-9659-2bc8d207b0aa,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+2B9ECDFA-41D6-4AEF-9087-1EE18BC407AD,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+50244a90-35d3-11ec-be76-613d00a742ca,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+0F176622-7F44-4A0C-BC90-09E2D88E25DD,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+4070CA64-AA55-468A-AEBD-AF96D7ACBFFE,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+167ECA3D-1510-4BF3-9AFC-EB0E8CDC920C,Critical,Critical,Employee report (ch.1),2011-15,Critical|Employee report|2011-15
+ba1d9d80-9e1e-11e7-8b0f-a996d3edc37c,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+2E6D9C3B-0BDB-4762-AB10-91E72C687B82,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+E971EF66-AD2E-476E-BB44-6B19DB57D4C8,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+1C2F1D6F-4D5D-433E-A384-7089B1F60F81,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+236c8830-e933-11e9-b01d-8d8474fb7a4b,Critical,Near miss,External researcher (ch.2/5),2011-15,Critical|External researcher|2011-15
+0D479C4D-E345-44BA-AC69-4D90164E5097,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+D1CE3F8D-F50B-4730-82E1-F5B27787CD4D,Near miss,Near miss,Internal security function (ch.1),2011-15,Near miss|Internal security function|2011-15
+2A701C62-9D6B-4816-B47B-2460D710AD93,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+7E1CCE9E-E502-4D79-BCC5-300D89D0EF83,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+B23ACB59-5773-4F6A-89F8-F48D78BE51E4,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+720F30D5-32F1-44E2-97F2-06F4E2884C04,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+DAE03331-EA43-465D-868B-247BD900C2EC,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+AA9D0D53-6C35-4F29-84A9-68B86BB6593E,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+34A40251-90C8-4FFF-BCDB-C66DEE3AD2B1,Critical,Critical,Attacker disclosure,<=2010,Critical|Attacker disclosure|<=2010
+A875C73C-566B-4D37-9616-7465710B64C9,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+9F5EC660-3CB5-46C1-93E1-24D8F54B5432,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+BB56FC70-8D1F-4073-B1C5-A2BD25A0BF50,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+62FA19AF-54A9-41F5-833E-A09F6A0266F2,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+48D6884D-5008-437C-B304-C089890A903A,Critical,Critical,Unknown,<=2010,Critical|Unknown|<=2010
+012E4242-E4BD-4B44-9C3C-DC4DBBD190E6,Near miss,Near miss,Attacker disclosure,2011-15,Near miss|Attacker disclosure|2011-15
+E157D01A-AFCF-456D-B40C-35865F5F8094,Near miss,Near miss,Higher-level notification (ch.6),2016-19,Near miss|Higher-level notification|2016-19
+ED7C3025-6FFF-4635-9FAA-646FB299EC4B,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+f3604ef0-9b0f-11e8-8050-370b93adfe70,Critical,Near miss,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+38a1e580-8696-11e7-8e76-6d3ed9e599f7,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+9174A6E7-ED28-44CF-A5E2-4836F10C2A77,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+F57F603B-1A8C-4CDA-8D70-E9792E4A5BE1,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+5AA49BCD-3D1C-457D-B534-BE303CA67B05,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+1315CCF4-03D1-4E53-9C35-9BA0D272A68B,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+4CF35E9F-0838-4A9F-8CE6-A33817CDB149,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+80BA819B-DB2B-4F4B-8A4C-B4154C7F84B8,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+801F8A1E-CD79-4408-AE0F-563FF451C3C9,Marginal,Marginal,Other external party (ch.2),2016-19,Marginal|Other external party|2016-19
+75C3E7F0-DF8D-422E-8CF0-D6FF068D72FC,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+508E2680-75C4-440F-8116-9803477056E0,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+7DA106F8-D1FC-48BE-8149-6419C97E4674,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+37DE7C25-598B-4DD4-9AF1-D3980BC5BD8D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+3F2EF4B3-D7BE-431F-AAC9-65ACEFEE263D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+6A6EFCC3-0823-4F5F-9FC7-9A1704C837A3,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+FE125AAC-5095-4832-8132-727D44A76B66,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+496B53C2-39D7-44C0-9E92-8667CA4DA9DC,Critical,Critical,Attacker disclosure,2011-15,Critical|Attacker disclosure|2011-15
+CFD33EC4-6F20-4F2A-BBDD-1DC535638984,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+5b789570-8c24-11e7-944b-11adeb58a7b0,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+61F0CC85-8D49-444A-9133-F018311085A0,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+FC4B4DC3-D764-43D6-A805-C3D1CA9570D0,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+6F97C96A-8BF8-4315-8FB3-F0F3934AAFD4,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+2E6C0F08-82C7-4E83-A65A-5D4B5FC05550,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+AA01C325-5B5F-4E18-A6F0-3FF65C631C34,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+08EBB221-6308-489D-A8E8-3ED46E587697,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+e68cd690-ce61-11e9-b4e5-4769cce343a0,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+B66E56EB-62A0-11E3-B4B7-14109FCE954D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+5A4FE0C9-28CD-4AB4-A34E-F3C864E01E48,Critical,Critical,Internal security function (ch.1),2016-19,Critical|Internal security function|2016-19
+C102D942-2886-4EE7-9B7A-FEF852F4DABB,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+713290B6-7831-4F1E-9331-1669B52A8001,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+C5A38D48-6C36-4A12-9554-C4802DE27377,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+6448D9EF-CCA8-4DDC-9FDD-A0BA8F02D3AD,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+A7AC0B92-A5EE-4140-BA7A-E8782AC3135A,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+74A0F529-A445-4EC3-8F8B-2DFE9ED8156E,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+F136F05C-E119-4F8D-B8B4-262D3FDAE8D8,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+f6feaf40-c593-11e7-8053-ff1e84d2b694,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+C3CA451A-B82E-461C-8D7C-1FBACCC0DC4A,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+859CE818-7F0A-4B14-9EB1-B0ACAC370DDA,Near miss,Near miss,Employee report (ch.1),2016-19,Near miss|Employee report|2016-19
+9754F225-C3FC-4FA7-8D6F-C531E0D40AA7,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+27E4BB0A-365B-4DBA-A140-0477F7F71647,Near miss,Near miss,Attacker disclosure,2011-15,Near miss|Attacker disclosure|2011-15
+AB70CA0F-2184-403C-8F6B-CAAF6E102140,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+63A4CAF8-2F1D-4CB9-A1AF-E1A426EE5F04,Near miss,Near miss,Higher-level notification (ch.6),2011-15,Near miss|Higher-level notification|2011-15
+E892301C-70B1-4264-9232-1C3BDA59B492,Marginal,Marginal,Unknown,2011-15,Marginal|Unknown|2011-15
+93BD00AF-33F0-40F1-A58E-AD81C8C3250D,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+5820EB16-C04D-49BA-A842-F455A11E1B95,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+96D817C5-FA3F-4BC7-A3D5-432868F71210,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+bfeae920-1197-11ec-a044-77090c8577a4,Marginal,Marginal,Employee report (ch.1),2016-19,Marginal|Employee report|2016-19
+D390FCA7-8F0A-4A43-BEBC-5F41BA4A0DEB,Critical,Critical,Higher-level notification (ch.6),2011-15,Critical|Higher-level notification|2011-15
+0546f650-971a-11e7-a11c-5542f7e3819f,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+222AAB0B-6524-49A5-83C6-99D482E7AD66,Critical,Critical,Employee report (ch.1),<=2010,Critical|Employee report|<=2010
+009b2f20-0b66-11e8-827c-bba53cbad290,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+8407B29E-AD2A-40F5-BA39-AE6C4A876247,Near miss,Near miss,Attacker disclosure,2011-15,Near miss|Attacker disclosure|2011-15
+b38be3f0-cd2e-11e9-a052-6392f3b8c0e8,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+4B492479-EF98-4426-8FA2-81843D407844,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+d10e2840-8cd8-11e7-811e-83915e56fc98,Critical,Critical,Unknown,2016-19,Critical|Unknown|2016-19
+b0e7e080-0fe0-11ec-8c66-bd734728b5ba,Critical,Critical,Unknown,2020+,Critical|Unknown|2020+
+35ADB6D4-E3C8-4C15-ADFE-7F0A59BFC347,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15
+F5256D61-27F2-4CA5-A40E-19309B3C99AF,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+8A604000-90FC-4563-9E59-F6EE7EDC41A5,Near miss,Near miss,Other external party (ch.2),2016-19,Near miss|Other external party|2016-19
+9DF42B8E-3F42-44E9-842A-6F3E48CF0AE7,Critical,Near miss,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+6D41BF5C-AD11-494E-A94D-C5F41A3A2413,Critical,Critical,Higher-level notification (ch.6),2011-15,Critical|Higher-level notification|2011-15
+95C67923-1A40-4EC8-9F85-9E3218AD4738,Near miss,Near miss,Internal security function (ch.1),2016-19,Near miss|Internal security function|2016-19
+B1CCC9F9-DB0F-49A3-A76E-2DFAC7FF0AC2,Near miss,Near miss,Higher-level notification (ch.6),2011-15,Near miss|Higher-level notification|2011-15
+a5d80050-8922-11e8-8760-271b3d9edf6d,Near miss,Near miss,Unknown,2016-19,Near miss|Unknown|2016-19
+7a671e40-8f64-11e8-a74f-e5450456a5bf,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+95DBE9A7-C65D-4B23-878C-63A19DBFBE00,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+18CC27D9-18D8-499C-8786-10E707FF0EA3,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+B940E74D-5450-4B94-87AF-2AEA8F9360A3,Critical,Critical,Attacker disclosure,2020+,Critical|Attacker disclosure|2020+
+B672E30F-62A0-11E3-AAF5-14109FCE954D,Critical,Critical,Unknown,2011-15,Critical|Unknown|2011-15
+FDE74A73-2BAB-4A6B-A6DD-DAE91948EEF5,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+5DEDC3F7-992A-4D3B-B71C-577CD848FA0F,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+DFC67214-FAF5-40A6-84D7-71F4B56EF4C5,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+A6CA3D50-2CA9-46D3-A746-10AFE75AAE0E,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+FF5BD2DE-59C7-4260-9592-2E16D9F7C09F,Marginal,Marginal,Attacker disclosure,2011-15,Marginal|Attacker disclosure|2011-15
+1F3E3415-9E72-4B81-A849-161940C95CBA,Near miss,Near miss,Unknown,2011-15,Near miss|Unknown|2011-15
+8A79A468-6B95-4939-9A7D-0D9631DA13B5,Critical,Critical,Employee report (ch.1),2011-15,Critical|Employee report|2011-15
+94b701d0-aa2a-11e8-b2b4-5de6d270e153,Critical,Critical,Other external party (ch.2),2016-19,Critical|Other external party|2016-19
+12009EE8-4A4C-4A67-A58B-6FF98449A8A0,Near miss,Near miss,Other external party (ch.2),2011-15,Near miss|Other external party|2011-15
+9CA132C5-CA27-4D20-ACD9-F8EAFE1E3067,Critical,Critical,Other external party (ch.2),2011-15,Critical|Other external party|2011-15
+D46ECDAD-0B7A-4ED2-A09C-7DDE01067BC4,Near miss,Near miss,Employee report (ch.1),2011-15,Near miss|Employee report|2011-15

@@ -1,0 +1,100 @@
+{
+ "temporal": {
+  "summary": {
+   "ntr": 5385,
+   "nte": 3083,
+   "F1": 0.4632054799719171,
+   "AUC": 0.6302320887748024
+  },
+  "deid": {
+   "ntr": 5385,
+   "nte": 3083,
+   "F1": 0.6545230641421584,
+   "AUC": 0.6516354016354017
+  }
+ },
+ "lengthq": [
+  {
+   "q": "Q1",
+   "words": "5-9",
+   "n": 1852,
+   "F1_raw": 0.7732941858228364,
+   "F1_deid": 0.7717721885491269
+  },
+  {
+   "q": "Q2",
+   "words": "10-18",
+   "n": 1573,
+   "F1_raw": 0.7293326305408668,
+   "F1_deid": 0.7329414998544772
+  },
+  {
+   "q": "Q3",
+   "words": "19-40",
+   "n": 1662,
+   "F1_raw": 0.744475433112826,
+   "F1_deid": 0.7476479162525674
+  },
+  {
+   "q": "Q4",
+   "words": "41-114",
+   "n": 1694,
+   "F1_raw": 0.7739777957785801,
+   "F1_deid": 0.7657262525683579
+  },
+  {
+   "q": "Q5",
+   "words": "115-2826",
+   "n": 1687,
+   "F1_raw": 0.7856196532667121,
+   "F1_deid": 0.7891145715996946
+  }
+ ],
+ "deid_share": 0.09342541995809207,
+ "top_crit": [
+  "veteran",
+  "attack",
+  "ransomware",
+  "hacking",
+  "va",
+  "fraudulent",
+  "leaked",
+  "of documents",
+  "full",
+  "data stolen",
+  "his",
+  "received",
+  "accounts",
+  "ddos",
+  "other"
+ ],
+ "top_nm": [
+  "laptop",
+  "computer",
+  "laptops",
+  "lost",
+  "missing",
+  "potential",
+  "unencrypted",
+  "was stolen",
+  "server",
+  "stolen",
+  "the laptop",
+  "device",
+  "computers",
+  "at risk",
+  "drive"
+ ],
+ "noVA": {
+  "summary": {
+   "n": 7903,
+   "F1": 0.7622256277975874,
+   "AUC": 0.8704673539285144
+  },
+  "deid": {
+   "n": 7903,
+   "F1": 0.757469067423016,
+   "AUC": 0.8638002791221824
+  }
+ }
+}
